@@ -1,1 +1,1 @@
-# Winternitz One-Time Signature Plus  
+# Concrete Algorithm  
